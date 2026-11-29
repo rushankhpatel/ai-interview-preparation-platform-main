@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mock Interview</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="interview-card">
+        <div class="interview-header">
+          <h1>Mock Interview</h1>
+          <p id="questionProgress">Question 1</p>
+        </div>
+
+        <div class="question-section">
+          <h2>Interview Question</h2>
+
+          <p id="questionText">Your interview question will appear here.</p>
+        </div>
+
+        <div class="answer-section">
+          <label for="answerInput">Your Answer</label>
+
+          <textarea
+            id="answerInput"
+            rows="8"
+            placeholder="Type your answer here..."
+          ></textarea>
+
+          <button id="submitAnswerBtn" class="start-btn">Submit Answer</button>
+        </div>
+
+        <div id="feedbackSection" class="feedback-section">
+          <h2>AI Feedback</h2>
+
+          <div id="feedbackContent">
+            Your feedback will appear here after submitting your answer.
+          </div>
+        </div>
+
+        <button id="nextQuestionBtn" class="start-btn" style="display: none">
+          Next Question
+        </button>
+
+            
+      </div>
+    </div>
+
+    <script src="interview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Results</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="results-card">
+
+            <div class="results-header">
+                <h1>Interview Results</h1>
+                <p>Your AI-powered interview performance summary</p>
+            </div>
+
+            <div class="overall-score-section">
+                <h2>Overall Score</h2>
+                <p id="overallScore">0 / 10</p>
+            </div>
+
+            <div class="results-summary">
+                <p>
+                    Questions Answered:
+                    <strong id="questionsAnswered">0</strong>
+                </p>
+            </div>
+
+            <div id="questionResults">
+                <!-- Individual question results will appear here -->
+            </div>
+
+            <div class="results-actions">
+
+    <button id="practiceAgainBtn" class="start-btn">
+        Practice Again
+    </button>
+
+    <button id="newInterviewBtn" class="start-btn">
+        Start New Interview
+    </button>
+
+</div>
+        </div>
+
+    </div>
+
+    <script src="results.js"></script>
+
+</body>
+</html>
